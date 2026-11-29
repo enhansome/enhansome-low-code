@@ -196,7 +196,7 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-25T12:51:31Z",
-                "open_issues": 386,
+                "open_issues": 389,
                 "owner": "microsoft",
                 "repo": "PowerPlatformConnectors",
                 "stars": 1306,
@@ -674,7 +674,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:31:02.004Z",
+    "last_updated": "2026-11-29T07:04:29.142Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Low Code platforms, vendors, tools and resources",
@@ -686,7 +686,7 @@
       "open_issues": 17,
       "owner": "zenitysec",
       "repo": "awesome-low-code",
-      "stars": 461,
+      "stars": 460,
       "topics": [
         "awesome",
         "awesome-list",
