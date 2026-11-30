@@ -175,7 +175,7 @@
                 "open_issues": 381,
                 "owner": "microsoft",
                 "repo": "Power-Fx",
-                "stars": 3363,
+                "stars": 3361,
                 "topics": [
                   "power-fx",
                   "powerfx"
@@ -269,7 +269,7 @@
                 "open_issues": 0,
                 "owner": "MicrosoftLearning",
                 "repo": "PL-900-Microsoft-Power-Platform-Fundamentals",
-                "stars": 345,
+                "stars": 346,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:21.608Z"
@@ -674,7 +674,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T07:04:29.142Z",
+    "last_updated": "2026-11-30T07:52:40.257Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Low Code platforms, vendors, tools and resources",
@@ -686,7 +686,7 @@
       "open_issues": 17,
       "owner": "zenitysec",
       "repo": "awesome-low-code",
-      "stars": 460,
+      "stars": 461,
       "topics": [
         "awesome",
         "awesome-list",
