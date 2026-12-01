@@ -140,7 +140,7 @@ A Low Code platform which supports full lifecycle API management, including crea
 
 ### Power Platform (Microsoft)
 
-* [XrmToolBox](https://github.com/MscrmTools/XrmToolBox) ⭐ 655 | 🐛 121 | 🌐 C# | 📅 2026-09-30 - An application that gather multiple tools to ease the customization and configuration of Microsoft Dynamics CRM/365/Dataverse/PowerApps.
+* [XrmToolBox](https://github.com/MscrmTools/XrmToolBox) ⭐ 656 | 🐛 121 | 🌐 C# | 📅 2026-09-30 - An application that gather multiple tools to ease the customization and configuration of Microsoft Dynamics CRM/365/Dataverse/PowerApps.
 * [Levelup for Dynamics CRM](https://github.com/rajyraman/Levelup-for-Dynamics-CRM) ⭐ 272 | 🐛 67 | 🌐 TypeScript | 📅 2026-04-15 - Chrome, Edge Chromium and Firefox Extension for Dynamics CRM/365/Power Apps Power users.
 * [Flow & Power Apps Migrator](https://github.com/Zerg00s/FlowPowerAppsMigrator) ⭐ 155 | 🐛 41 | 🌐 PowerShell | 📅 2025-08-05 - Converts SharePoint Data sources for the MS Flow and PowerApps to a new tenant of your choice.
 * [Power Platform Adoption Framework](https://github.com/PowerPlatformAF/PowerPlatformAF) ⭐ 135 | 🐛 64 | 📅 2021-03-20 - The framework that enables people to create beautiful and useful things on Power Platform deployed in large, enterprise-grade organizations.
@@ -151,7 +151,7 @@ A Low Code platform which supports full lifecycle API management, including crea
 ### Power Platform (Microsoft)
 
 * [Microsoft Power Fx](https://github.com/microsoft/Power-Fx) ⭐ 3,361 | 🐛 381 | 🌐 C# | 📅 2026-11-03 - Power Fx Low Code programming language.
-* [Power Platform Connectors](https://github.com/microsoft/PowerPlatformConnectors) ⭐ 1,306 | 🐛 389 | 🌐 C# | 📅 2026-11-25 - This is a repository for Microsoft Power Automate, Power Apps, and Azure Logic Apps connectors.
+* [Power Platform Connectors](https://github.com/microsoft/PowerPlatformConnectors) ⭐ 1,306 | 🐛 390 | 🌐 C# | 📅 2026-12-01 - This is a repository for Microsoft Power Automate, Power Apps, and Azure Logic Apps connectors.
 
 ### Workato
 
@@ -176,7 +176,7 @@ A Low Code platform which supports full lifecycle API management, including crea
 * [Power Apps Samples](https://github.com/pnp/powerapps-samples) ⚠️ Archived - Contains curated community Microsoft Power App samples.
 * [Power Automate Samples](https://github.com/pnp/powerautomate-samples) ⚠️ Archived - Contains curated community samples for Microsoft Power Automate.
 * [SharePoint Power Platform Solutions](https://github.com/pnp/sp-power-platform-solutions) ⚠️ Archived - Sample PowerApps solutions designed to be used in SharePoint context.
-* [PowerApps Samples](https://github.com/Eickhel/PowerApps-samples) ⭐ 84 | 🐛 6 | 🌐 TypeScript | 📅 2026-10-30 - Power Apps samples by Power Nimbus.
+* [PowerApps Samples](https://github.com/Eickhel/PowerApps-samples) ⭐ 84 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01 - Power Apps samples by Power Nimbus.
 * [Power Apps Branding Template](https://github.com/iAmManCat/PowerApps-Branding-Template) ⭐ 73 | 🐛 0 | 🌐 PowerShell | 📅 2024-07-31 - A template to empower developers and reduce time wasted on control changes.
 * [Consume Power BI](https://github.com/ferrybouwman/Power-BI-Read-Only-REST-API) ⭐ 19 | 🐛 3 | 🌐 PowerShell | 📅 2022-11-08 - Solution based on either Powershell or Power Automate (Flow) to consume the recently released Power BI Asynchronous Unified Scanning API.
 * [Message Center in Teams](https://github.com/ericsche/MCinTeams) ⭐ 3 | 🐛 2 | 📅 2023-04-12 - A simple PowerAutomate solution to gather Message Center announcements and post them in a Teams channel.
@@ -219,9 +219,9 @@ A Low Code platform which supports full lifecycle API management, including crea
 
 ### Power Platform (Microsoft)
 
-* [Awesome No Code Low Code](https://github.com/valentin-vogel/awesome-nocode-lowcode) ⭐ 419 | 🐛 2 | 📅 2026-11-21 - A collection of awesome No Code and Low Code resources.
+* [Awesome No Code Low Code](https://github.com/valentin-vogel/awesome-nocode-lowcode) ⭐ 418 | 🐛 2 | 📅 2026-11-21 - A collection of awesome No Code and Low Code resources.
 * [Awesome Microsoft Power Platform](https://github.com/Power-Maverick/awesome-power-platform) ⭐ 114 | 🐛 3 | 📅 2022-10-14 - A collection of awesome things regarding the Power Platform ecosystem.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
